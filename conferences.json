@@ -1,0 +1,10 @@
+{
+    "Conference": {
+      "users": 2,
+      "type": 0
+    },
+    "Review_Meeting": {
+      "users": 3,
+      "type": 1
+    }
+  }
